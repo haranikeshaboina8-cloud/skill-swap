@@ -1,0 +1,13 @@
+node_modules/
+dist/
+client/dist/
+prisma/dev.db
+prisma/dev.db-journal
+.env
+uploads/
+
+# Local Netlify folder
+.netlify
+
+# Office temporary lock files
+~$*
